@@ -1,8 +1,11 @@
+# General Commands
 | Command | Description | Permission
 | --- | --- | --- |
 | `/deluxehub` | Display the help message | deluxehub.help |
 | `/deluxehub reload` | Reload the configuration files | deluxehub.reload |
 | `/deluxehub scoreboard` | Toggle the scoreboard on/off | deluxehub.scoreboard |
+| Command | Description | Permission
+| --- | --- | --- |
 | `/deluxehub hologram` | Display help message for Holograms | deluxehub.holograms |
 | `/deluxehub hologram list` | List all holograms | deluxehub.holograms |
 | `/deluxehub hologram create <ID>` | Create a new hologram | deluxehub.holograms |
