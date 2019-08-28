@@ -20,20 +20,20 @@
 # Gamemode Commands
 | Command | Description | Permission
 | --- | --- | --- |
-| `/gamemode <GAMEMODE> [PLAYER]` | Change to any gamemode | deluxehub.gamemode deluxehub.gamemode.others |
-| `/gma [PLAYER]` | Change gamemode to adventure | deluxehub.gamemode deluxehub.gamemode.others |
-| `/gmc [PLAYER]` | Change gamemode to creative | deluxehub.gamemode deluxehub.gamemode.others |
-| `/gms [PLAYER]` | Change gamemode to survival | deluxehub.gamemode deluxehub.gamemode.others |
-| `/gmsp [PLAYER]` | Change gamemode to spectator | deluxehub.gamemode deluxehub.gamemode.others
+| `/gamemode <GAMEMODE> [PLAYER]` | Change to any gamemode | deluxehub.gamemode - deluxehub.gamemode.others |
+| `/gma [PLAYER]` | Change gamemode to adventure | deluxehub.gamemode - deluxehub.gamemode.others |
+| `/gmc [PLAYER]` | Change gamemode to creative | deluxehub.gamemode - deluxehub.gamemode.others |
+| `/gms [PLAYER]` | Change gamemode to survival | deluxehub.gamemode - deluxehub.gamemode.others |
+| `/gmsp [PLAYER]` | Change gamemode to spectator | deluxehub.gamemode - deluxehub.gamemode.others
 
 # Misc Commands
 | Command | Description | Permission
 | --- | --- | --- |
 | `/lockchat` | Lock global chat | deluxehub.lockchat |
 | `/clearchat` | Clear global chat | deluxehub.clearchat |
-| `/clearinventory [PLAYER]` | Clear your inventory | deluxehub.clearinventory deluxehub.clearinventory.others |
-| `/fly [PLAYER]` | Enable/disable flight mode | deluxehub.fly deluxehub.fly.others |
-| `/heal [PLAYER]` | Heal yourself | deluxehub.heal deluxehub.heal.others |
+| `/clearinventory [PLAYER]` | Clear your inventory | deluxehub.clearinventory - deluxehub.clearinventory.others |
+| `/fly [PLAYER]` | Enable/disable flight mode | deluxehub.fly - deluxehub.fly.others |
+| `/heal [PLAYER]` | Heal a player | deluxehub.heal - deluxehub.heal.others |
 | `/setlobby` | Set the lobby spawn location | deluxehub.setlobby |
 | `/lobby` | Teleport to the lobby location | N/A |
 | `/vanish` | Disappear into thin air | deluxehub.vanish
