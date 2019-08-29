@@ -1,4 +1,4 @@
-## Welcome to the DeluxeHub Wiki!
+![](https://i.imgur.com/sJafO6B.png)
 
 Here you can find all the documentation to fully configure and use DeluxeHub. Please see the links below for the documentation.
 
