@@ -42,6 +42,8 @@
 # Misc Permissions
 | Desciption| Permission(s)
 | --- | --- |
+| AntiWDL Bypass | deluxehub.antiwdl.bypass |
+| AntiWDL Notify | deluxehub.antiwdl.notify |
 | Anti-Swear Bypass | deluxehub.chat.bypass |
 | Anti-Swear Notify | deluxehub.chat.notify |
 | Lockchat Bypass | deluxehub.lockchat.bypass |
