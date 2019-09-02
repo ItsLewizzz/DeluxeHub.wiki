@@ -40,7 +40,7 @@
 | `/vanish` | Disappear into thin air | deluxehub.vanish
 
 # Misc Permissions
-| Desciption| Permission(s)
+| Description| Permission
 | --- | --- |
 | AntiWDL Bypass | deluxehub.antiwdl.bypass |
 | AntiWDL Notify | deluxehub.antiwdl.notify |
