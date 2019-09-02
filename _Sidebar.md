@@ -8,3 +8,6 @@
 
 **Miscellaneous**
 * [Action Types](https://github.com/ItsLewizzz/DeluxeHub/wiki/Action-Types)
+
+**Support**
+* [Contact us](https://github.com/ItsLewizzz/DeluxeHub/wiki/Contact-us)
