@@ -7,4 +7,4 @@
 * [Commands & Permissions](https://github.com/ItsLewizzz/DeluxeHub/wiki/Commands-and-Permissions)
 
 **Miscellaneous**
-* [Commands & Permissions](https://github.com/ItsLewizzz/DeluxeHub/wiki/Action-Types)
+* [Action Types](https://github.com/ItsLewizzz/DeluxeHub/wiki/Action-Types)
