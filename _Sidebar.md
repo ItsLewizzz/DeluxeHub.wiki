@@ -1,2 +1,3 @@
 **General Information**
-* [Home](https://www.google.com)
+* [Home](https://github.com/ItsLewizzz/DeluxeHub/wiki)
+* [Installation](https://github.com/ItsLewizzz/DeluxeHub/wiki/Installation)
