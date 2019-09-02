@@ -43,9 +43,9 @@
 | Description| Permission
 | --- | --- |
 | AntiWDL Bypass | deluxehub.antiwdl.bypass |
-| AntiWDL Notify | deluxehub.antiwdl.notify |
+| AntiWDL Notify | deluxehub.antiwdl.alert |
 | Anti-Swear Bypass | deluxehub.chat.bypass |
-| Anti-Swear Notify | deluxehub.chat.notify |
+| Anti-Swear Notify | deluxehub.chat.alert |
 | Lockchat Bypass | deluxehub.lockchat.bypass |
 | Command-Blocker Bypass | deluxehub.blockedcommands.bypass |
 | Double-Jump Bypass | deluxehub.doublejump.bypass |
