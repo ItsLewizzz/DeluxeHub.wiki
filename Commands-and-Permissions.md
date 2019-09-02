@@ -38,3 +38,18 @@
 | `/setlobby` | Set the lobby spawn location | deluxehub.setlobby |
 | `/lobby` | Teleport to the lobby location | N/A |
 | `/vanish` | Disappear into thin air | deluxehub.vanish
+
+# Misc Permissions
+| Desciption| Permission(s)
+| --- | --- |
+| Anti-Swear Bypass | deluxehub.chat.bypass |
+| Anti-Swear Notify | deluxehub.chat.notify |
+| Lockchat Bypass | deluxehub.lockchat.bypass |
+| Command-Blocker Bypass | deluxehub.blockedcommands.bypass |
+| Double-Jump Bypass | deluxehub.doublejump.bypass |
+| PvP Bypass | deluxehub.player.pvp |
+| Place Blocks | deluxehub.block.place |
+| Break Blocks | deluxehub.block.break |
+| Block Interact | deluxehub.block.interact
+| Item Drop | deluxehub.item.drop |
+| Item Pickup | deluxehub.item.pickup |
