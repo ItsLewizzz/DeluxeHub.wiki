@@ -6,11 +6,7 @@ Please check with the specifications below to ensure DeluxeHub runs smoothly on 
 
 **Java Version:** Java 8 or above is required.
 
-### Optional Dependencies
-
-**Vault**
-* This allows DeluxeHub to utilize the group and balance placeholders from your economy/permissions plugin.
-* Link: https://dev.bukkit.org/projects/vault
+### Optional Dependencies (recommended)
 
 **PlaceholderAPI**
 * This plugin allows you to use placeholders from many public plugins across Spigot in DeluxeHub.
