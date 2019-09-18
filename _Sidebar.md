@@ -11,6 +11,3 @@
 
 **Support**
 * [Contact me](https://github.com/ItsLewizzz/DeluxeHub/wiki/Contact-us)
-
-**Hypixel**
-* [Hypixel](https://www.hypixel.net/)
