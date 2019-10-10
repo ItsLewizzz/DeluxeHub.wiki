@@ -29,7 +29,7 @@ You can find the description and examples for each action below:
 ### Player Title
 * **Action Syntax:** `[title] <title;subtitle;fadein;stay;fadeout>`
 * **Description:** This send a title message to the player.
-* **Example:** `[title] <Welcome %player%;to ExampleMC!;3;5;3`
+* **Example:** `[title] Welcome %player%;to ExampleMC!;3;5;3`
 
 ### Player Sound
 * **Action Syntax:** `[sound] <sound>`
