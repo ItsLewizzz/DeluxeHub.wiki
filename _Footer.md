@@ -1,1 +1,1 @@
-© 2019 Lewis D
+© 2019 Lewis D (ItsLewizzz). All rights reserved.
