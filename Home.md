@@ -1,8 +1,6 @@
 ![](https://i.imgur.com/sJafO6B.png)
 
 ## Wikipedia
-Here you can find all the documentation to fully configure and utilise DeluxeHub. 
-
-**Please see the sidebar to the right to navigate the documentation.**
+**This wiki is no longer supported. Please see the new wiki https://wiki.lewisdev.fun**
 
 
